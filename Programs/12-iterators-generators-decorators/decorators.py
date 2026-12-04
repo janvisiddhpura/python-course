@@ -1,3 +1,4 @@
+# decorators: takes another function, adds extra behavior to it, and return the enhanced function without changing its original code.
 def greet(fx):
     def mfx(*args, **kwargs):
         print("Welcome!")
