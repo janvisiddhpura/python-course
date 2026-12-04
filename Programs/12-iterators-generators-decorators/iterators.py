@@ -17,3 +17,14 @@ my_for_loop(a)
 
 b = [11, 22, 33, 44, 55]
 my_for_loop(b)
+
+# 2. using iter() on iterator
+num = [1, 2, 3, 4, 5]
+
+iter_obj = iter(num)
+print('Address of iter_obj1:', id(iter_obj))
+
+iter_obj2 = iter(iter_obj)
+print('Address of iter_obj2:', id(iter_obj2))
+
+# both iter_obj1 and iter_obj2 point to the same iterator object, so they have the same address.
